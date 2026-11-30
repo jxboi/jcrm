@@ -302,6 +302,13 @@ body .agent-message .pipeline-lines.agent-bubble{background:transparent;border:0
 .idea-illustration{position:absolute;left:-48px;top:50%;transform:translateY(-50%);width:39px;height:30px;display:block;pointer-events:none}
 /* iter54: standalone Linked targets keep inline deal mentions unchanged. */
 .deal-detail [aria-labelledby="deal-linked"] .simple-activity>div{width:100%;min-width:0}
+/* Position the inline buttons so their extra padding receives pointer hits. */
+.feed-text .feed-link[data-feed="2"],.goal-account .feed-link{
+  position:relative;
+  --feed-link-hit-padding:max(0px,24px - 1lh);
+  padding-block-end:var(--feed-link-hit-padding);
+  margin-block-end:calc(-1 * var(--feed-link-hit-padding));
+}
 .deal-detail [aria-labelledby="deal-linked"] .feed-link{display:flex;align-items:center;width:100%;min-height:44px;padding:8px 0}
 /* iter59 frost: header veil, discs and Jo pill blur the thread behind them instead of washing it to white */
 .app-header{--frost-blur:14px;--frost-veil:36%;--frost-pill:58%;--frost-disc-top:74%;--frost-disc-bot:56%;--frost-hi:#ffffffb3}
